@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RocketPacks</title>
+  <link rel="stylesheet" href="styles.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="Nav-Section">
+        <a href="index.html">Home</a>
+      </div>
+      <div class="Nav-Section">
+        <a href="packs.html">Mix</a>
+        <a href="ground.html">Ground</a>
+        <a href="air.html">Air</a>
+      </div>
+    </nav>
+  </header>
+    <main>
+      <div class="Search-Container">
+        <div class="Searchbar">
+            <input type="text" placeholder="Enter keyword.." class="Search-Input" onkeyup="filterFunction()" id="filter"><a><i class="fas fa-search"></i></a>
+        </div>
+        </div>
+<section>
+  <div class="Packs-Container">
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Aerial Car Control</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        <ul>
+          <li>Rank: Gold II</li>
+          <li>Maker: Kevpert</li>
+          <li>Date: 2018</li>
+        </ul>
+        <div>
+          <a id="PackCode1" style="display:none;">A3E1-92C2-8757-4195</a>
+          <button class="Copy-Btn" data-copy="PackCode1" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Shadow Defense</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        <ul>
+          <li>Rank: Diamond II</li>
+          <li>Maker: Orangepie</li>
+          <li>Date: 2018</li>
+        </ul>
+        <div>
+          <a id="PackCode2" style="display:none;">5CCE-FB29-7B05-A0B1</a>
+          <button class="Copy-Btn" data-copy="PackCode2" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Best Goals Recreated</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        <ul>
+          <li>Rank: Grand Champion I</li>
+          <li>Maker: amustycow</li>
+          <li>Date: 2018</li>
+        </ul>
+        <div>
+          <a id="PackCode3" style="display:none;">7593-53A0-3827-1AC9</a>
+          <button class="Copy-Btn" data-copy="PackCode3" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Ground Shots</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        <ul>
+          <li>Rank: Gold I</li>
+          <li>Maker: Unknown</li>
+          <li>Date: 2024</li>
+        </ul>
+        <div>
+          <a id="PackCode4" style="display:none;">6EB1-79B2-33B8-681C</a>
+          <button class="Copy-Btn" data-copy="PackCode4" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Powershots</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        <ul>
+          <li>Rank: Silver III</li>
+          <li>Maker: Unknown</li>
+          <li>Date: 2024</li>
+        </ul>
+        <div>
+          <a id="PackCode5" style="display:none;">7028-5E10-88EF-E83E</a>
+          <button class="Copy-Btn" data-copy="PackCode5" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Basic Rebound Practice</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        
+        <ul>
+          <li>Rank: Gold II</li>
+          <li>Maker: Unknown</li>
+          <li>Date: 2024</li>
+        </ul>
+        <div>
+          <a id="PackCode6" style="display:none;">3DBA-229E-745C-429C</a>
+          <button class="Copy-Btn" data-copy="PackCode6" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Dribble Training</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        <ul>
+          <li>Rank: Platinum III</li>
+          <li>Maker: Unknown</li>
+          <li>Date: 2024</li>
+        </ul>
+        <div>
+          <a id="PackCode7" style="display:none;">04C1-42C8-6E5D-6F75</a>
+          <button class="Copy-Btn" data-copy="PackCode7" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Wall Shots</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        
+        <ul>
+          <li>Rank: Platinum II</li>
+          <li>Maker: Unknown</li>
+          <li>Date: 2024</li>
+        </ul>
+        <div>
+          <a id="PackCode8" style="display:none;">9F6D-4387-4C57-2E4B</a>
+          <button class="Copy-Btn" data-copy="PackCode8" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Basic Aerials</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        <ul>
+          <li>Rank: Diamond I</li>
+          <li>Maker: Unknown</li>
+          <li>Date: 2024</li>
+        </ul>
+        <div>
+          <a id="PackCode9" style="display:none;">F0BD-E416-D47D-AF28</a>
+          <button class="Copy-Btn" data-copy="PackCode9" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Diamond Mechanics</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        
+        <ul>
+          <li>Rank: Diamond I</li>
+          <li>Maker: Unknown</li>
+          <li>Date: 2024</li>
+        </ul>
+        <div>
+          <a id="PackCode10" style="display:none;">3B40-CE8C-58EB-32B3</a>
+          <button class="Copy-Btn" data-copy="PackCode10" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+    <div class="Pack-Card">
+      <div class="Top-Card-Part">
+        <h2>Diamond Pack</h2>
+      </div>
+      <div class="Bottom-Card-Part">
+        <ul>
+          <li>Rank: Diamond II</li>
+          <li>Maker: Thanovic</li>
+          <li>Date: 2024</li>
+        </ul>
+        <div>
+          <a id="PackCode11" style="display:none;">504C-DCCB-6FAB-666C</a>
+          <button class="Copy-Btn" data-copy="PackCode11" onclick="copyCode(this)"><h2>COPY</h2></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    </main>
+      <footer>
+        <div class="Footer-Part">
+            <div class="Footer-Section">
+                <p>This website has been made to help all type of Rocket League players. RocketPacks provide loads of training packs for people to improve their gameplay.</p>
+                <p><i class="fas fa-solid fa-copyright"></i> RocketPacks</p>
+            </div>
+        </div>
+    </footer>
+  <script src="index.js"></script>
+</body>
+</html>

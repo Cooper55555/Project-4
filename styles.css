@@ -1,0 +1,233 @@
+:root {
+    --black: #0b0c10;
+    --lightblack: #1f2029;
+    --green: #2ecc71;
+    --darkgreen: #228f4f;
+    --white: #ffffff;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+    font-family: 'Bubblegum Sans', cursive;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: #0b0c10;
+    padding: 15px 30px;
+}
+
+nav a {
+    margin: 20px 50px;
+    font-size: 30px;
+    text-decoration: none;
+    color: var(--white);
+}
+
+a:hover {
+    color: var(--green);
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 65px;
+}
+
+h2 {
+    font-size: 45px;
+}
+
+p {
+    font-size: 25px;
+}
+
+a {
+    font-size: 25px;
+}
+
+.Green-Text {
+    color: var(--green);
+}
+
+.Card-About {
+    width: 300px;
+    box-shadow: 0 0 8px var(--lightblack);
+    padding: 30px;
+    border-radius: 24px;
+    margin: 20px;
+}
+
+.Card-About h2, .Card-About p {
+    text-align: center;
+}
+
+.Card-About a {
+    padding: 10px;
+    width: 0;
+    display: flex;
+    text-decoration: none;
+    color: var(--white);
+}
+
+.Card-About span {
+    transition: 0.5s;
+    margin-left: 5px;
+}
+
+.Card-About a:hover{
+    color: var(--green);
+}
+
+.Card-About a:hover > span {
+    margin-left: 12px;
+}
+
+.Provide-Part-Container {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.Provide-Part-Text {
+    text-align: center;
+    margin: 80px 10px 30px 10px;
+}
+
+footer {
+    margin-top: 150px;
+    padding: 20px;
+    flex-direction: column;
+    height: 100%;
+    text-align: center;
+}
+
+footer p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.Pack-Card {
+    width: 300px;
+    height: auto;
+    text-align: center;
+    border: 5px solid var(--lightblack);
+    border-radius: 24px;
+    margin: 20px;
+}
+
+.Bottom-Card-Part {
+    padding: 20px;
+}
+
+.Pack-Card li{
+    list-style-type: none;
+    text-align: left;
+    padding: 15px;
+    font-size: 24px;
+}
+
+.Copy-Btn {
+    margin-top: 20px;
+    width: 100px;
+    padding: 5px 15px;
+    background-color: var(--darkgreen);
+    border: 5px solid var(--darkgreen);
+    border-radius: 24px;
+    color: var(--white);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.Copy-Btn h2 {
+    font-size: 16px;
+}
+
+.Copy-Btn:hover {
+    background-color: var(--green);
+}
+
+.Top-Card-Part {
+    padding: 20px;
+    height: auto;
+    background: radial-gradient(circle  , var(--green), var(--darkgreen));
+    border-top-left-radius: 19px;
+    border-top-right-radius: 19px;
+    border-bottom-right-radius: 50%;
+}
+
+.Packs-Container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.Searchbar {
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--lightblack);
+    border: none;
+    border-radius: 24px;
+    padding: 10px 20px;
+    margin: 40px 0;
+}
+
+.Search-Input {
+    Width: 90%;
+    background-color: var(--lightblack);
+    font-size: 18px;
+    color: var(--white);
+    border: none;
+    margin-right: 15px;
+}
+
+.Search-Input:focus {
+    outline: none;
+}
+
+.Search-Container {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+@media screen and (max-width: 1000px) {
+    .Provide-Part-Container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 20px;
+    }
+
+    nav {
+        display:flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        margin: 10px 10px;
+    }
+
+    .Nav-Section {
+        justify-content: center;
+        display: flex;
+    }
+
+    .Provide-Part-Text h1 {
+        margin-bottom: 20px;
+    }
+
+    .Search-Container {
+        margin: 0 30px;
+    }
+}
